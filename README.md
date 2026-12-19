@@ -375,35 +375,7 @@ The objective was to improve development efficiency while independently understa
 | 4 | Debugging and Refactoring | Helped identify errors and suggested improvements to existing code. | Reproduced issues, checked fixes, and retested affected functionality. |
 | 5 | Automated Testing | Assisted in creating unit and integration test cases. | Executed tests and reviewed assertions and test results. |
 
-> **Note:** Update the activities above to reflect the Code0 tasks actually performed during development.
 
----
-
-## Screenshots and Demonstration
-
-Application screenshots can be added to the `docs/screenshots/` directory.
-
-### Application Screenshots
-
-#### Dashboard
-
-![Dashboard](docs/screenshots/dashboard.png)
-
-#### Create Task
-
-![Create Task](docs/screenshots/create-task.png)
-
-#### Task Management
-
-![Task Management](docs/screenshots/task-management.png)
-
-### Demo Video
-
-Add your application demonstration link here:
-
-[Watch TaskFlow Demo](YOUR_DEMO_VIDEO_LINK)
-
----
 
 ## Known Limitations
 
