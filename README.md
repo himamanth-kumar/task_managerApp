@@ -381,9 +381,7 @@ The objective was to improve development efficiency while independently understa
 
 - The application currently focuses on core task management functionality.
 - Authentication and authorization are not included unless implemented.
-- Additional features can be introduced as the application evolves.
 
-> Update this section to reflect the actual limitations of the submitted version.
 
 ---
 
